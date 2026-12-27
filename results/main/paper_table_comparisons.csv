@@ -1,0 +1,7 @@
+comparison,macro-F1 difference,95% CI low,95% CI high,reliable
+Question-guided attention vs BanglaBERT only,-0.022,-0.039,-0.004,True
+Question-guided attention vs Hybrid: evidence as text,-0.027,-0.045,-0.009,True
+Hybrid: evidence as text vs BanglaBERT only,0.005,-0.01,0.019,False
+Hybrid: evidence as text vs Linear SVM,0.146,0.122,0.169,True
+BanglaBERT only vs Linear SVM,0.141,0.117,0.166,True
+Linear SVM vs Rule-based,0.22,0.19,0.251,True

@@ -1,0 +1,13 @@
+question,items,annotator A vs B,qga_table
+D1 Doer or subject,271,0.99,0.877
+D2 Affected,257,0.964,0.617
+D3 Recipient,270,0.935,0.813
+D4 Dan or archana,29,1.0,0.439
+D5 Means or manner,261,0.927,0.882
+D6 Source,272,0.968,0.789
+D7 Place or domain,265,0.928,0.793
+D8 Time,275,1.0,0.0
+D9 Cause,274,1.0,0.0
+D9b Arises from,5,1.0,0.0
+D11 Comparison,278,1.0,0.0
+D12 Physical destination,278,1.0,0.0

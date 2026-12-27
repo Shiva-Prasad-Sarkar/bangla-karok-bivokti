@@ -1,0 +1,4 @@
+"comparison (share of changed predictions, seed-voted)",difference (points),95% CI low,95% CI high,reliable
+Hybrid: evidence as text vs BanglaBERT only,-3.3,-7.1,0.0,False
+Question-guided attention vs BanglaBERT only,0.0,-5.6,5.3,False
+Question-guided attention vs Hybrid: evidence as text,3.3,-2.0,9.5,False

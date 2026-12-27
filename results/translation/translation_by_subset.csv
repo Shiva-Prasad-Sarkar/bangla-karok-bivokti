@@ -1,0 +1,11 @@
+subset,system,items,found,kept %,changed %,95% CI,unclear %,not found % of items
+normal,nllb_1_3b,890,744,73.5,8.2,6.4–10.4,18.3,16.4
+normal,nllb_600m,890,748,72.2,7.4,5.7–9.4,20.5,16.0
+difficult,nllb_1_3b,1296,1028,44.6,21.4,19.0–24.0,33.9,20.7
+difficult,nllb_600m,1296,1053,42.0,22.8,20.4–25.4,35.2,18.8
+ambiguous ending,nllb_1_3b,1309,1046,52.6,15.3,13.2–17.6,32.1,20.1
+ambiguous ending,nllb_600m,1309,1079,51.0,15.9,13.9–18.2,33.1,17.6
+zero marker,nllb_1_3b,620,514,63.0,14.4,11.6–17.7,22.6,17.1
+zero marker,nllb_600m,620,493,58.2,15.2,12.3–18.7,26.6,20.5
+postposition,nllb_1_3b,242,198,60.6,23.7,18.3–30.1,15.7,18.2
+postposition,nllb_600m,242,216,61.6,21.8,16.8–27.7,16.7,10.7

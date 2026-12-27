@@ -1,0 +1,12 @@
+comparison (macro-F1 difference),old labels,corrected labels
+25% of the training data: hybrid vs BanglaBERT,"+0.043 [+0.024, +0.063]","+0.047 [+0.027, +0.067]"
+50% of the training data: hybrid vs BanglaBERT,"+0.005 [-0.016, +0.024]","+0.008 [-0.011, +0.028]"
+full hybrid vs hybrid without marker,"+0.010 [-0.005, +0.027]","+0.014 [-0.003, +0.032]"
+full hybrid vs hybrid without position,"-0.002 [-0.015, +0.012]","+0.001 [-0.013, +0.015]"
+full hybrid vs hybrid without pos,"-0.002 [-0.016, +0.013]","+0.003 [-0.013, +0.018]"
+full hybrid vs hybrid without cues,"-0.006 [-0.022, +0.009]","-0.004 [-0.019, +0.012]"
+full hybrid vs hybrid without rule,"-0.008 [-0.023, +0.007]","-0.005 [-0.021, +0.012]"
+question model: with vs without human answers,"+0.020 [+0.001, +0.037]","+0.021 [+0.003, +0.038]"
+synthetic data added vs not: BanglaBERT only,"+0.016 [-0.001, +0.034]","+0.019 [+0.002, +0.037]"
+synthetic data added vs not: Hybrid: evidence as text,"+0.009 [-0.009, +0.026]","+0.008 [-0.011, +0.028]"
+synthetic data added vs not: Question-guided attention,"+0.019 [+0.002, +0.036]","+0.017 [-0.001, +0.035]"

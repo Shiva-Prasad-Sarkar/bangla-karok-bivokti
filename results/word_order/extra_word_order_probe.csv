@@ -1,0 +1,13 @@
+model,sentences,n,seeds,prediction changed %,accuracy before %,accuracy after move %
+BanglaBERT only,all,212,3,9.6 ± 0.8,86.6,85.4
+BanglaBERT only,without unmarked look-alikes,207,3,9.2 ± 0.4,86.5,85.5
+BanglaBERT only,moved before the verb,162,3,9.7 ± 1.0,87.0,86.4
+BanglaBERT only,moved to the front,50,3,9.3 ± 1.9,85.3,82.0
+Hybrid: evidence as text,all,212,3,6.8 ± 0.8,87.6,85.7
+Hybrid: evidence as text,without unmarked look-alikes,207,3,6.4 ± 1.1,87.3,85.8
+Hybrid: evidence as text,moved before the verb,162,3,7.4 ± 1.0,87.7,85.4
+Hybrid: evidence as text,moved to the front,50,3,4.7 ± 0.9,87.3,86.7
+Question-guided attention,all,212,3,9.1 ± 2.1,86.8,85.5
+Question-guided attention,without unmarked look-alikes,207,3,9.0 ± 2.3,86.8,85.3
+Question-guided attention,moved before the verb,162,3,8.4 ± 2.1,87.9,87.0
+Question-guided attention,moved to the front,50,3,11.3 ± 3.4,83.3,80.7

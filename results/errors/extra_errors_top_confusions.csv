@@ -1,0 +1,13 @@
+gold,predicted,decided by,errors
+karma,karta,D1 doer,50
+karta,karma,D2 affected,32
+adhikaran,karan,D5 means,32
+apadan,adhikaran,"D7/D8/D12 place, time or destination",26
+sampradan,karma,D2 affected,26
+karan,adhikaran,"D7/D8/D12 place, time or destination",24
+karma,sampradan,D3 recipient,20
+adhikaran,karma,D2 affected,17
+karan,apadan,D6/D11 source or comparison,16
+apadan,karan,D5 means,16
+karma,adhikaran,"D7/D8/D12 place, time or destination",13
+karta,adhikaran,"D7/D8/D12 place, time or destination",12

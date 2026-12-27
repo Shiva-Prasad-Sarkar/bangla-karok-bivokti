@@ -1,0 +1,8 @@
+{
+  "chosen": "hybrid_text",
+  "mean_dev_macro_f1": {
+    "hybrid_late": 0.7603,
+    "hybrid_text": 0.8103
+  },
+  "rule": "higher mean dev macro-F1 over all seeds and folds; test scores not used"
+}

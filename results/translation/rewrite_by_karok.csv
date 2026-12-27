@@ -1,0 +1,23 @@
+system,condition,Karok,role,n,changed % original,changed % rewritten,kept % original,kept % rewritten
+nllb_600m,gold karok,অপাদান কারক,source,59,50.8,11.9,18.6,72.9
+nllb_600m,gold karok,করণ কারক,instrument/cause,151,21.9,8.6,15.2,35.1
+nllb_600m,gold karok,কর্তৃকারক,doer,48,47.9,8.3,31.2,64.6
+nllb_600m,gold karok,কর্মকারক,object,22,9.1,13.6,59.1,63.6
+nllb_600m,gold karok,সম্প্রদান কারক,recipient,46,21.7,15.2,50.0,69.6
+nllb_600m,predicted karok,অধিকরণ কারক,place/time,222,0.9,3.2,71.2,71.2
+nllb_600m,predicted karok,অপাদান কারক,source,63,52.4,23.8,19.0,60.3
+nllb_600m,predicted karok,করণ কারক,instrument/cause,160,20.6,9.4,14.4,33.8
+nllb_600m,predicted karok,কর্তৃকারক,doer,49,46.9,14.3,30.6,57.1
+nllb_600m,predicted karok,কর্মকারক,object,22,9.1,4.5,59.1,63.6
+nllb_600m,predicted karok,সম্প্রদান কারক,recipient,46,21.7,13.0,50.0,71.7
+nllb_1_3b,gold karok,অপাদান কারক,source,53,54.7,11.3,13.2,66.0
+nllb_1_3b,gold karok,করণ কারক,instrument/cause,151,13.2,6.0,14.6,37.7
+nllb_1_3b,gold karok,কর্তৃকারক,doer,46,45.7,6.5,39.1,78.3
+nllb_1_3b,gold karok,কর্মকারক,object,20,5.0,5.0,70.0,80.0
+nllb_1_3b,gold karok,সম্প্রদান কারক,recipient,37,16.2,10.8,67.6,81.1
+nllb_1_3b,predicted karok,অধিকরণ কারক,place/time,220,3.2,4.1,70.9,70.5
+nllb_1_3b,predicted karok,অপাদান কারক,source,57,54.4,22.8,15.8,54.4
+nllb_1_3b,predicted karok,করণ কারক,instrument/cause,160,14.4,10.0,14.4,34.4
+nllb_1_3b,predicted karok,কর্তৃকারক,doer,47,44.7,8.5,38.3,74.5
+nllb_1_3b,predicted karok,কর্মকারক,object,18,5.6,5.6,66.7,83.3
+nllb_1_3b,predicted karok,সম্প্রদান কারক,recipient,37,16.2,13.5,67.6,75.7

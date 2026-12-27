@@ -1,0 +1,16 @@
+# Data: download it from Mendeley Data (see README)
+Final Dataset/
+Annotation Pilot/
+Annotation Round 2/
+Experiments/
+Release/
+*.xlsx
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Models
+*.pt
+*.bin
+*.safetensors

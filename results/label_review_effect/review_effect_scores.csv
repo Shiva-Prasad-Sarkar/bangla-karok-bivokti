@@ -1,0 +1,6 @@
+model,macro-F1 old labels,macro-F1 corrected,change,accuracy corrected
+Rule-based,0.455,0.459,0.004,0.476
+Linear SVM,0.672,0.681,0.009,0.676
+BanglaBERT only,0.766,0.78,0.013,0.786
+Hybrid: evidence as text,0.786,0.803,0.017,0.81
+Question-guided attention,0.763,0.777,0.014,0.783
